@@ -108,11 +108,7 @@ button:focus-visible {
   color: var(--text);
 }
 
-.topbar nav a.active {
-  color: var(--text);
-}
-
-.topbar nav a.active::after {
+.topbar nav a:hover::after {
   width: 100%;
 }
 
@@ -157,24 +153,26 @@ main {
   margin-bottom: 2rem;
 }
 
-/* Scroll reveal */
+/* Fade-in on load (CSS only — no scroll trigger without JS) */
 
 .reveal {
   opacity: 0;
   transform: translateY(16px);
-  transition: opacity 0.5s ease, transform 0.5s ease;
+  animation: reveal-in 0.6s ease forwards;
 }
 
-.reveal.is-visible {
-  opacity: 1;
-  transform: translateY(0);
+@keyframes reveal-in {
+  to {
+    opacity: 1;
+    transform: none;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
   .reveal {
+    animation: none;
     opacity: 1;
     transform: none;
-    transition: none;
   }
 }
 
