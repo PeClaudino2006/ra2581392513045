@@ -2,217 +2,235 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
-  <title>Portfólio - Pedro Claudino Nunes</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pedro Claudino Nunes — Portfólio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
-  
-  <header class="header">
-    <button class="menu-btn" onclick="toggleMenu()">
-      <span></span>
-      <span></span>
-      <span></span>
-    </button>
-    <h1>Portfólio Acadêmico</h1>
+
+  <header class="topbar">
+    <a href="#" class="logo">pedro<span>.dev</span></a>
+    <nav>
+      <a href="#sobre" data-nav>sobre</a>
+      <a href="#trajetoria" data-nav>projetos</a>
+      <a href="#metodologia" data-nav>como trabalho</a>
+      <a href="#stack" data-nav>stack</a>
+      <a href="#contato" data-nav>contato</a>
+    </nav>
   </header>
 
-  <aside class="sidebar" id="sidebar">
-    <nav>
-      <a href="#sobre"></a>
-            <a href="#sobre"></a>
-
-      <a href="#projetos">Projetos</a>
-      <a href="#habilidades">Habilidades</a>
-      <a href="#contato">Contato</a>
-    </nav>
-  </aside>
-
-  <main class="conteudo">
+  <main>
 
     <section class="hero">
+      <div class="hero-glow"></div>
       <img src="profilepicture.jpeg" alt="Foto de Pedro" class="hero-img">
-      <h2>Pedro Claudino Nunes</h2>
-      <p>Estudante de Desenvolvimento de Software Multiplataforma</p>
-      <a href="#projetos" class="btn">Ver Meus Projetos</a>
+      <div class="hero-text">
+        <p class="prompt">$ whoami<span class="cursor"></span></p>
+        <h1>Pedro Claudino Nunes</h1>
+        <p class="hero-desc">Estudante de Desenvolvimento de Software Multiplataforma na FATEC Jacareí, atualmente no 4º semestre.</p>
+        <div class="hero-actions">
+          <a href="#trajetoria" class="btn btn-primary">Ver projetos</a>
+          <a href="#contato" class="btn btn-ghost">Contato</a>
+        </div>
+      </div>
     </section>
 
-<section id="sobre" class="secao">
-  <h2>Sobre Mim</h2>
-  <p>Sou estudante de Desenvolvimento de Software Multiplataforma na FATEC Jacarei (2° semestre) e também tenho formação técnica em Informática pelo Instituto de Tecnologia de Jacarei (ITJ).</p>
-  
-  <h3>Objetivos</h3>
-  <p>Meu objetivo é crescer de forma equilibrada em todas as áreas da minha vida, académica e profissionalmente, desenvolvendo habilidades acessíveis, profissionalmente, meu objetivo é me tornar competente na minha área de atuação, contribuindo com soluções eficazes, além de me desenvolver continuamente para alcançar posições de maior responsabilidade, e contribuindo de forma eficaz na minha área de atuação, sempre em busca de evolução e realização.</p>
+    <section id="sobre" class="section reveal">
+      <div class="section-head">
+        <span class="section-index">01</span>
+        <h2>Sobre</h2>
+      </div>
+      <p>Curso Desenvolvimento de Software Multiplataforma na Fatec Jacareí, com formação técnica em Informática pelo Instituto de Tecnologia de Jacareí (ITJ). Meu trabalho ao longo do curso tem sido majoritariamente baseado em projetos reais — a Aprendizagem Baseada em Projetos (ABP) — normalmente em equipe, do banco de dados à interface. Este portfólio documenta essa trajetória.</p>
+    </section>
 
-</section>
+    <section id="trajetoria" class="section">
+      <div class="section-head reveal">
+        <span class="section-index">02</span>
+        <h2>Trajetória</h2>
+      </div>
+      <p class="section-intro reveal">Quatro ciclos de ABP, do primeiro semestre ao projeto atual em desenvolvimento.</p>
 
-   <section id="projetos" class="secao">
-  <h2>Projetos Acadêmicos</h2>
+      <ol class="timeline">
 
-  <div class="cards">
-
-    <div class="card">
-      <img src="codemasters.jfif" alt="Imagem do projeto Code Masters" class="card-img">
-      <h3>Projeto Acadêmico Code Masters</h3>
-      <p>Aplicação web desenvolvida no 1º semestre de DSM para estimular o aprendizado prático. A proposta permitindo que os estudantes criem soluções inovadoras enquanto aprimoram suas habilidades no desenvolvimento de software.</p>
-      <a href="https://github.com/CodeMasters-dsm/Projeto" target="_blank" class="btn">Repositório</a>
-    </div>
-
-    <div class="card">
-      <img src="exceptionhandlers.jpeg" alt="Imagem do projeto ExceptionHandlers" class="card-img">
-      <h3>Projeto Acadêmico ExceptionH4ndlers</h3>
-      <p>Aplicação web desenvolvida no 2º semestre de DSM para visualização e disseminação de dados limnológicos coletados pelo INPE. Com o objetivo de subsidiar estudos sobre o Balanço de Carbono nos Reservatórios de Furnas Centrais Elétricas S.A.</p>
-      <a href="https://github.com/ExceptionH4ndlers/ABP_2DSM" target="_blank" class="btn">Repositório</a>
-    </div>
-
-    <div class="card">
-      <img src="portifolio.png" alt="Imagem do Portfólio" class="card-img">
-      <h3>Portfólio Acadêmico</h3>
-      <p>Portfólio pessoal que reúne meus principais projetos desenvolvidos durante minha formação em Desenvolvimento de Software Multiplataforma. Aqui você encontrará aplicações web, trabalhos acadêmicos e experimentos criados com foco em boas práticas.</p>
-      <a href="https://github.com/fatec-jacarei-dsm-portfolio/ra2581392513045" target="_blank" class="btn">Repositório</a>
-    </div>
-
-  </div>
-</section>
-
-<section id="projetos" class="secao">
-  <h2>Projetos Pessoais</h2>
-
-  <div class="cards">
-
-    <div class="card">
-      <img src="github.png" alt="Imagem do GitHub" class="card-img">
-      <h3>GitHub</h3>
-      <p>Repositório pessoal dedicado aos meus projetos de Desenvolvimento de Software Multiplataforma. Aqui você encontrará minhas atividades acadêmicas, projetos e estudos voltados para desenvolvimento web, lógica de programação e outras linguagens</p>
-      <a href="https://github.com/PeClaudino2006?tab=repositories" target="_blank" class="btn">Repositório</a>
-    </div>
-
-    <div class="card">
-      <img src="planejamento.png" alt="Imagem do Git de atividades" class="card-img">
-      <h3>Projetos em Desenvolvimento</h3>
-      <p>Repositório de Projetos em Desenvolvimento. <br>Este repositório contém projetos e atividades que estão atualmente em construção. Os arquivos aqui apresentados ainda passam por ajustes, revisões e testes.</br></p>
-      <a href="https://github.com/PeClaudino2006/Fatec_Atividades" target="_blank" class="btn">Repositório</a>
-    </div>
-
-  </div>
-</section>
-
-    <section id="habilidades" class="secao habilidades">
-      <h2>Habilidades & Tecnologias</h2>
-      <div class="skills-container">
-
-        <div class="skill-card">
-          <div class="skill-header">
-            <i class="fab fa-html5"></i>
-            <span>HTML5</span>
-            <span class="skill-level" title="Avançado">90%</span>
+        <li class="entry reveal">
+          <span class="version">v1.0</span>
+          <div class="entry-body">
+            <div class="entry-media">
+              <img src="codemasters.jfif" alt="Logo Code Masters" loading="lazy">
+            </div>
+            <div class="entry-content">
+              <div class="entry-head">
+                <h3>Code Masters</h3>
+                <span class="status status-done">concluído</span>
+              </div>
+              <p>Aplicação web desenvolvida no 1º semestre para estimular o aprendizado prático em equipe, propondo que os estudantes criassem soluções próprias enquanto desenvolviam habilidades de programação.</p>
+              <div class="tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div>
+              <a href="https://github.com/CodeMasters-dsm/Projeto" target="_blank" class="link">Repositório</a>
+            </div>
           </div>
-          <div class="skill-bar">
-            <div class="skill-fill html" style="--width:90%;"></div>
+        </li>
+
+        <li class="entry reveal">
+          <span class="version">v2.0</span>
+          <div class="entry-body">
+            <div class="entry-media">
+              <img src="exceptionhandlers.jpeg" alt="Logo Exception Handlers" loading="lazy">
+            </div>
+            <div class="entry-content">
+              <div class="entry-head">
+                <h3>ExceptionH4ndlers</h3>
+                <span class="status status-done">concluído</span>
+              </div>
+              <p>Aplicação web do 2º semestre para visualização e disseminação de dados limnológicos coletados pelo INPE, subsidiando estudos sobre o Balanço de Carbono nos Reservatórios de Furnas Centrais Elétricas S.A.</p>
+              <div class="tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Visualização de dados</span></div>
+              <a href="https://github.com/ExceptionH4ndlers/ABP_2DSM" target="_blank" class="link">Repositório</a>
+            </div>
           </div>
+        </li>
+
+        <li class="entry reveal">
+          <span class="version">v3.0</span>
+          <div class="entry-body">
+            <div class="entry-media">
+              <div class="mock mock-kanban" aria-hidden="true">
+                <span class="bar" style="--h:38%"></span>
+                <span class="bar" style="--h:72%"></span>
+                <span class="bar" style="--h:55%"></span>
+                <span class="bar" style="--h:90%"></span>
+              </div>
+            </div>
+            <div class="entry-content">
+              <div class="entry-head">
+                <h3>1000 Valle · Sistema de Leads</h3>
+                <span class="status status-done">concluído</span>
+              </div>
+              <p>CRM full-stack de gestão de leads para a concessionária 1000 Valle Multimarcas, construído em equipe ao longo de múltiplas sprints: kanban de leads, fluxo de negociação com validação de estágios, dashboard analítico, autenticação JWT com controle de acesso por papel e testes unitários.</p>
+              <div class="tags"><span>React</span><span>TypeScript</span><span>Node.js</span><span>PostgreSQL</span><span>Docker</span></div>
+              <a href="https://github.com/NexussDev/abp-3-valle-leads-system" target="_blank" class="link">Repositório</a>
+            </div>
+          </div>
+        </li>
+
+        <li class="entry reveal">
+          <span class="version">v4.0</span>
+          <div class="entry-body">
+            <div class="entry-media">
+              <div class="mock mock-mobile" aria-hidden="true">
+                <span class="mock-bar"></span>
+                <span class="mock-line"></span>
+                <span class="mock-line short"></span>
+                <span class="mock-fab"></span>
+              </div>
+            </div>
+            <div class="entry-content">
+              <div class="entry-head">
+                <h3>Projeto ABP · 4º semestre</h3>
+                <span class="status status-planning">em planejamento</span>
+              </div>
+              <p>Novo ciclo de ABP, ainda em fase de imersão — detalhes do projeto chegam conforme a definição do escopo com a equipe.</p>
+              <div class="tags"><span>Flutter</span><span>Dart</span></div>
+              <span class="link link-disabled">Repositório em breve</span>
+            </div>
+          </div>
+        </li>
+
+      </ol>
+    </section>
+
+    <section id="metodologia" class="section">
+      <div class="section-head reveal">
+        <span class="section-index">03</span>
+        <h2>Como eu trabalho</h2>
+      </div>
+      <p class="section-intro reveal">Alguns hábitos que vieram se repetindo de projeto em projeto.</p>
+
+      <div class="principles">
+
+        <div class="principle reveal">
+          <span class="principle-tag">full-stack</span>
+          <p>Já passei pelas duas pontas em mais de um projeto: modelagem de dados relacional e não-relacional, API e interface — do 1000 Valle ao L'Alliance P&amp;M.</p>
         </div>
 
-        <div class="skill-card">
-          <div class="skill-header">
-            <i class="fab fa-css3-alt"></i>
-            <span>CSS3</span>
-            <span class="skill-level" title="Avançado">85%</span>
-          </div>
-          <div class="skill-bar">
-            <div class="skill-fill css" style="--width:85%;"></div>
-          </div>
+        <div class="principle reveal">
+          <span class="principle-tag">sprints</span>
+          <p>Entrega incremental faz parte da rotina: o Sistema de Leads da 1000 Valle avançou em sprints sucessivas, com backlog revisado a cada ciclo.</p>
         </div>
 
-        <div class="skill-card">
-          <div class="skill-header">
-            <i class="fab fa-js"></i>
-            <span>JavaScript</span>
-            <span class="skill-level" title="Intermediário">58%</span>
-          </div>
-          <div class="skill-bar">
-            <div class="skill-fill js" style="--width:58%;"></div>
-          </div>
+        <div class="principle reveal">
+          <span class="principle-tag">debug</span>
+          <p>Bug de codificação corrompendo JSON, conflito de nomes de variável, arquivo legado escondendo uma pasta inteira — resolver esse tipo de problema é parte do trabalho, não uma exceção.</p>
         </div>
 
-        <div class="skill-card">
-          <div class="skill-header">
-            <i class="fab fa-node-js"></i>
-            <span>Node.js</span>
-            <span class="skill-level" title="Intermediário">70%</span>
-          </div>
-          <div class="skill-bar">
-            <div class="skill-fill node" style="--width:70%;"></div>
-          </div>
+        <div class="principle reveal">
+          <span class="principle-tag">equipe</span>
+          <p>A maior parte dos meus projetos de ABP foi construída em grupo, com controle de versão compartilhado entre os membros da equipe.</p>
         </div>
 
-        <div class="skill-card">
-          <div class="skill-header">
-            <i class="fas fa-database"></i>
-            <span>SQL / SQL Server</span>
-            <span class="skill-level" title="Intermediário">75%</span>
-          </div>
-          <div class="skill-bar">
-            <div class="skill-fill sql" style="--width:75%;"></div>
-          </div>
-        </div>
+      </div>
+    </section>
 
-        <div class="skill-card">
-          <div class="skill-header">
-            <i class="fas fa-code"></i>
-            <span>TypeScript</span>
-            <span class="skill-level" title="Básico">65%</span>
-          </div>
-          <div class="skill-bar">
-            <div class="skill-fill ts" style="--width:65%;"></div>
-          </div>
+    <section id="stack" class="section">
+      <div class="section-head reveal">
+        <span class="section-index">04</span>
+        <h2>Stack</h2>
+      </div>
+      <div class="stack-groups">
+        <div class="stack-group reveal">
+          <h4>Linguagens</h4>
+          <div class="tags"><span>JavaScript</span><span>TypeScript</span><span>SQL</span><span>Dart</span></div>
         </div>
+        <div class="stack-group reveal">
+          <h4>Frontend</h4>
+          <div class="tags"><span>React</span><span>HTML5</span><span>CSS3</span><span>Flutter</span></div>
+        </div>
+        <div class="stack-group reveal">
+          <h4>Backend</h4>
+          <div class="tags"><span>Node.js</span><span>Express</span></div>
+        </div>
+        <div class="stack-group reveal">
+          <h4>Dados</h4>
+          <div class="tags"><span>PostgreSQL</span><span>MongoDB</span><span>SQL Server</span></div>
+        </div>
+        <div class="stack-group reveal">
+          <h4>Ferramentas</h4>
+          <div class="tags"><span>Docker</span><span>Git &amp; GitHub</span><span>Figma</span></div>
+        </div>
+      </div>
+    </section>
 
+    <section class="section reveal">
+      <div class="section-head">
+        <span class="section-index">05</span>
+        <h2>Outros repositórios</h2>
+      </div>
+      <p class="section-intro">Onde ficam as atividades e estudos que não são projetos de ABP.</p>
+      <div class="links-list">
+        <a href="https://github.com/PeClaudino2006?tab=repositories" target="_blank" class="link link-icon">
+          <img src="github.png" alt="" aria-hidden="true">
+          GitHub pessoal
+        </a>
+        <a href="https://github.com/PeClaudino2006/Fatec_Atividades" target="_blank" class="link">Projetos em desenvolvimento</a>
       </div>
     </section>
 
   </main>
 
   <footer id="contato">
-    <h3>Opções de Contato</h3>
+    <div class="section-head">
+      <span class="section-index">06</span>
+      <h2>Contato</h2>
+    </div>
     <div class="footer-links">
       <a href="https://github.com/PeClaudino2006" target="_blank">GitHub</a>
-      <a href="pedro.nunes11@fatec.sp.gov.br">E-mail</a>
+     <!-- <a href="mailto:pedro.nunes11@fatec.sp.gov.br">E-mail</a>-->
       <a href="https://www.linkedin.com/in/pedro-claudino-0566472b9/" target="_blank">LinkedIn</a>
     </div>
+    <p class="footer-note">© <span id="year"></span> Pedro Claudino Nunes</p>
   </footer>
 
-<script>
-  function toggleMenu() {
-    const sidebar = document.getElementById("sidebar");
-    const btn = document.querySelector(".menu-btn");
-
-    sidebar.classList.toggle("active");
-    btn.classList.toggle("active");
-  }
-
-  document.addEventListener("DOMContentLoaded", () => {
-    const skillsSection = document.querySelector(".habilidades");
-    const fills = document.querySelectorAll(".skill-fill");
-
-    fills.forEach(fill => fill.style.width = "0");
-
-    const observer = new IntersectionObserver((entries, observer) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          fills.forEach(fill => {
-            const targetWidth = fill.style.getPropertyValue("--width");
-            fill.style.transition = "width 1.2s ease-in-out";
-            fill.style.width = targetWidth;
-          });
-          observer.unobserve(skillsSection);
-        }
-      });
-    }, { threshold: 0.3 });
-
-    observer.observe(skillsSection);
-  });
-</script>
-
-
+  <script src="script.js" defer></script>
 </body>
 </html>
